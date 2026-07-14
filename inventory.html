@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Used Car Inventory | All Star Auto Group</title>
+    <meta
+      name="description"
+      content="Browse used cars, trucks and SUVs for sale in Poland, Ohio."
+    />
+    <meta name="theme-color" content="#29314A" />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body data-page="inventory">
+    <div id="siteHeader"></div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a> / Inventory
+          </div>
+          <h1>Shop Our Inventory</h1>
+          <p style="color: rgba(255, 255, 255, 0.75); margin-top: 12px">
+            Search our current selection of quality pre-owned vehicles.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-panel">
+            <div class="field">
+              <i class="fa-solid fa-magnifying-glass"></i
+              ><input id="search" placeholder="Search year, make or model" />
+            </div>
+            <select id="make">
+              <option value="all">All Makes</option>
+              <option>BMW</option>
+              <option>Toyota</option>
+              <option>Honda</option>
+              <option>Ford</option>
+              <option>Chevrolet</option>
+              <option>Jeep</option>
+              <option>Nissan</option>
+              <option>GMC</option>
+              <option>Dodge</option>
+              <option>Subaru</option></select
+            ><select id="body">
+              <option value="all">All Body Styles</option>
+              <option>Sedan</option>
+              <option>SUV</option>
+              <option>Truck</option></select
+            ><select id="maxPrice">
+              <option value="all">Any Price</option>
+              <option value="20000">Under $20,000</option>
+              <option value="30000">Under $30,000</option>
+              <option value="40000">Under $40,000</option></select
+            ><select id="sort">
+              <option value="newest">Newest</option>
+              <option value="oldest">Oldest</option>
+              <option value="lowprice">Lowest Price</option>
+              <option value="highprice">Highest Price</option>
+              <option value="lowmiles">Lowest Mileage</option></select
+            ><button class="btn small outline" id="resetFilters">Reset</button>
+          </div>
+          <div class="inventory-meta">
+            <strong id="resultCount">0 vehicles found</strong
+            ><label
+              ><input type="checkbox" id="savedOnly" style="width: auto" />
+              Saved only</label
+            >
+          </div>
+          <div class="vehicle-grid" id="vehicleGrid"></div>
+        </div>
+      </section>
+    </main>
+    <div id="siteFooter"></div>
+    <script src="assets/js/app.js"></script>
+    <script src="data/inventory.js"></script>
+    <script src="assets/js/inventory.js"></script>
+  </body>
+</html>

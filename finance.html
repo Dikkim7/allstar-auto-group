@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Auto Financing | All Star Auto Group</title>
+    <meta
+      name="description"
+      content="Estimate a payment and start a financing request with All Star Auto Group."
+    />
+    <meta name="theme-color" content="#29314A" />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <div id="siteHeader"></div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumbs"><a href="index.html">Home</a> / Finance</div>
+          <h1>Flexible Auto Financing</h1>
+          <p style="color: rgba(255, 255, 255, 0.75); margin-top: 12px">
+            Estimate a monthly payment and start your request.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col">
+          <div class="card">
+            <h3>Payment Calculator</h3>
+            <div class="form-group">
+              <label>Vehicle Price</label
+              ><input id="loanPrice" type="number" placeholder="30000" />
+            </div>
+            <div class="form-group">
+              <label>Down Payment</label
+              ><input id="downPayment" type="number" placeholder="5000" />
+            </div>
+            <div class="form-group">
+              <label>Interest Rate (%)</label
+              ><input
+                id="interestRate"
+                type="number"
+                step=".01"
+                placeholder="6.5"
+              />
+            </div>
+            <div class="form-group">
+              <label>Loan Term</label
+              ><select id="loanTerm">
+                <option value="">Choose a term</option>
+                <option value="36">36 months</option>
+                <option value="48">48 months</option>
+                <option value="60">60 months</option>
+                <option value="72">72 months</option>
+                <option value="84">84 months</option>
+              </select>
+            </div>
+            <button class="btn" onclick="calcPayment()">
+              Calculate Payment
+            </button>
+            <div class="payment-result" id="paymentResult">
+              Enter your information to estimate a payment.
+            </div>
+          </div>
+          <div class="card">
+            <h3>Start Your Finance Request</h3>
+            <form onsubmit="handleDemoForm(event, 'Finance request')">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Full Name</label><input required />
+                </div>
+                <div class="form-group">
+                  <label>Email</label><input type="email" required />
+                </div>
+                <div class="form-group">
+                  <label>Phone</label><input type="tel" required />
+                </div>
+                <div class="form-group">
+                  <label>Vehicle</label><input id="financeVehicle" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Message</label
+                ><textarea
+                  rows="5"
+                  placeholder="Tell us how we can help"
+                ></textarea>
+              </div>
+              <button class="btn" type="submit">Submit Request</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section alt">
+        <div class="container">
+          <span class="eyebrow">Financing FAQ</span>
+          <h2 class="section-title">Common questions</h2>
+          <div class="two-col">
+            <div class="card">
+              <h3>Can I apply with less-than-perfect credit?</h3>
+              <p>
+                Our team can discuss available options based on your situation.
+                Approval and terms are determined by participating lenders.
+              </p>
+            </div>
+            <div class="card">
+              <h3>What should I bring?</h3>
+              <p>
+                A valid driver’s license, proof of income, proof of residence,
+                and insurance information are commonly requested.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="siteFooter"></div>
+    <script src="assets/js/app.js"></script>
+    <script src="data/inventory.js"></script>
+    <script src="assets/js/finance.js"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Value Your Trade | All Star Auto Group</title>
+    <meta
+      name="description"
+      content="Quality pre-owned vehicles in Poland, Ohio."
+    />
+    <meta name="theme-color" content="#29314A" />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <div id="siteHeader"></div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a> / Trade-In
+          </div>
+          <h1>Value Your Trade</h1>
+          <p style="color: rgba(255, 255, 255, 0.75); margin-top: 12px">
+            Tell us about your current vehicle and request an appraisal.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <form
+            class="two-col"
+            onsubmit="handleDemoForm(event, 'Trade-in request')"
+          >
+            <div class="card">
+              <h3>Vehicle Information</h3>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Year</label><input type="number" required />
+                </div>
+                <div class="form-group">
+                  <label>Make</label><input required />
+                </div>
+                <div class="form-group">
+                  <label>Model</label><input required />
+                </div>
+                <div class="form-group">
+                  <label>Mileage</label><input type="number" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>VIN (optional)</label><input />
+              </div>
+              <div class="form-group">
+                <label>Condition</label
+                ><select required>
+                  <option value="">Choose condition</option>
+                  <option>Excellent</option>
+                  <option>Good</option>
+                  <option>Fair</option>
+                  <option>Needs Work</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Additional details</label><textarea rows="5"></textarea>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Your Contact Information</h3>
+              <div class="form-group">
+                <label>Full Name</label><input required />
+              </div>
+              <div class="form-group">
+                <label>Email</label><input type="email" required />
+              </div>
+              <div class="form-group">
+                <label>Phone</label><input type="tel" required />
+              </div>
+              <div class="form-group">
+                <label>Preferred contact</label
+                ><select>
+                  <option>Phone</option>
+                  <option>Email</option>
+                  <option>Text</option>
+                </select>
+              </div>
+              <button class="btn" type="submit">Request Trade Value</button>
+              <p
+                style="
+                  color: var(--slate);
+                  margin-top: 14px;
+                  font-size: 0.86rem;
+                "
+              >
+                Final value requires an in-person inspection.
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <div id="siteFooter"></div>
+    <script src="assets/js/app.js"></script>
+    <script src="data/inventory.js"></script>
+  </body>
+</html>

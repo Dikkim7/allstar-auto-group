@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact All Star Auto Group | Poland, OH</title>
+    <meta
+      name="description"
+      content="Quality pre-owned vehicles in Poland, Ohio."
+    />
+    <meta name="theme-color" content="#29314A" />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <div id="siteHeader"></div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumbs"><a href="index.html">Home</a> / Contact</div>
+          <h1>Contact All Star Auto Group</h1>
+          <p style="color: rgba(255, 255, 255, 0.75); margin-top: 12px">
+            Call, email, get directions, or send us a message.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col">
+          <div class="card">
+            <h3>Send Us a Message</h3>
+            <form onsubmit="handleDemoForm(event, 'Contact message')">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Name</label><input required />
+                </div>
+                <div class="form-group">
+                  <label>Email</label><input type="email" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Phone</label><input type="tel" />
+              </div>
+              <div class="form-group">
+                <label>Message</label><textarea rows="6" required></textarea>
+              </div>
+              <button class="btn" type="submit">Send Message</button>
+            </form>
+          </div>
+          <div class="card" id="hours">
+            <h3>Visit Our Store</h3>
+            <p>
+              <b>Address</b><br />8962 Youngstown Pittsburgh Rd<br />Poland, OH
+              44514
+            </p>
+            <p style="margin-top: 14px">
+              <b>Phone</b><br /><a href="tel:+13304235090">330-423-5090</a>
+            </p>
+            <p style="margin-top: 14px">
+              <b>Email</b><br /><a href="mailto:allstarautoohio@gmail.com"
+                >allstarautoohio@gmail.com</a
+              >
+            </p>
+            <hr
+              style="
+                border: 0;
+                border-top: 1px solid var(--line);
+                margin: 20px 0;
+              "
+            />
+            <p><b>Monday–Friday</b> · 9:00 AM–6:00 PM</p>
+            <p><b>Saturday</b> · 9:00 AM–3:00 PM</p>
+            <p><b>Sunday</b> · Closed</p>
+          </div>
+        </div>
+      </section>
+      <section class="section alt">
+        <div class="container">
+          <iframe
+            class="map"
+            src="https://www.google.com/maps?q=8962%20Youngstown%20Pittsburgh%20Rd%20Poland%20OH%2044514&output=embed"
+            loading="lazy"
+            title="All Star Auto Group map"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <div id="siteFooter"></div>
+    <script src="assets/js/app.js"></script>
+    <script src="data/inventory.js"></script>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+@media (max-width: 1180px) {
+  .nav-wrap {
+    grid-template-columns: 220px 1fr auto;
+  }
+  .brand {
+    width: 215px;
+  }
+  .vehicle-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .filter-panel {
+    grid-template-columns: 2fr repeat(2, 1fr);
+  }
+  .filter-panel > *:nth-child(n + 4) {
+    grid-column: auto;
+  }
+  .quick-grid,
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 880px) {
+  .social-nav {
+    display: none;
+  }
+  .nav-wrap {
+    display: flex;
+    justify-content: space-between;
+  }
+  .main-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    background: #fff;
+    padding: 12px 6% 20px;
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.12);
+  }
+  .main-nav.open {
+    display: flex;
+  }
+  .main-nav > a,
+  .drop-trigger {
+    width: 100%;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+  }
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    background: var(--soft);
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+  .menu-btn {
+    display: block;
+  }
+  .hero {
+    min-height: 620px;
+  }
+  .vehicle-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .filter-panel {
+    grid-template-columns: 1fr 1fr;
+  }
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+  .detail-sidebar {
+    position: static;
+  }
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+  .review-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .spec-grid,
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .main-gallery img {
+    height: 430px;
+  }
+}
+@media (max-width: 620px) {
+  .container {
+    width: 90%;
+  }
+  .section {
+    padding: 56px 0;
+  }
+  .brand {
+    width: 175px;
+    height: 58px;
+  }
+  .hero {
+    min-height: 620px;
+    background-position: 63% center;
+  }
+  .hero h1 {
+    font-size: 3.25rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .quick-grid,
+  .trust-grid,
+  .stats,
+  .vehicle-grid,
+  .review-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .quick-grid {
+    margin-top: -30px;
+  }
+  .stat {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .filter-panel {
+    grid-template-columns: 1fr;
+  }
+  .section-head {
+    align-items: start;
+    flex-direction: column;
+  }
+  .vehicle-media {
+    height: 235px;
+  }
+  .form-grid,
+  .spec-grid,
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .main-gallery img {
+    height: 300px;
+  }
+  .thumb-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .thumb-row button {
+    height: 70px;
+  }
+  .modal {
+    padding: 10px;
+  }
+  .modal-card {
+    padding: 18px;
+  }
+  .floating a,
+  .floating button {
+    width: 48px;
+    min-width: 48px;
+    padding: 0;
+  }
+  .floating span {
+    display: none;
+  }
+  .compare-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .footer-grid {
+    gap: 26px;
+  }
+}
